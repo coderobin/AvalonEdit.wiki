@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/12344367/making-avalonedit-mvvm-compatible
